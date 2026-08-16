@@ -1,0 +1,23 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.DS_Store
+
+*.log
+
+model_cache/
+models/
+
+# Supplied challenge data - never commit/package
+data/
