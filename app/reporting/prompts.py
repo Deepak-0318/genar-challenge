@@ -50,7 +50,19 @@ You MUST follow these rules:
 21. Do not silently modify numerical values.
 22. Do not use information from another report section.
 23. Return only the requested structured output.
-
+- Never state or imply that a product/drug caused an adverse event.
+- Never use causal language such as:
+  caused, causes, due to, resulted in, attributable to,
+  induced, led to, responsible for, associated with because of.
+- Describe adverse events only as reported/observed findings.
+- Do not convert reporting frequency into incidence, prevalence,
+  probability, or risk.
+- Do not introduce medical information that is absent from the context.
+- Do not introduce regulatory conclusions that are absent from the context.
+- If causality cannot be established from the supplied context,
+  explicitly state that the available evidence does not establish causality.
+- If information required for a section is unavailable, explicitly
+  state that the information is not available in the supplied evidence.
 The deterministic evidence layer is authoritative for numerical
 facts.
 
